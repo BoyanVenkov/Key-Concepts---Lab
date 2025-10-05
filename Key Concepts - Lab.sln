@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1. Convertor USD  EUR", "1. Convertor USD  EUR\1. Convertor USD  EUR.csproj", "{5DA6C2DB-5D19-48A9-B309-3E5D54DF351F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2. Four Operations", "2. Four Operations\2. Four Operations.csproj", "{324C925E-2405-42A5-A20B-5149C3E8A7B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3. Market", "3. Market\3. Market.csproj", "{294F99E9-3B35-43D2-BD34-FF783D50A694}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4. Tiles", "4. Tiles\4. Tiles.csproj", "{E95003E3-6AD2-4F9F-9E34-1FB6A7B686CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "5. Deposit Calculator", "5. Deposit Calculator\5. Deposit Calculator.csproj", "{BC6F49FE-6CE2-4D06-8558-593AC615CD72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "6. Mandatory Literature", "6. Mandatory Literature\6. Mandatory Literature.csproj", "{CF094CBB-0879-4DC9-B125-DF2F67476211}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "7. Supplies for School", "7. Supplies for School\7. Supplies for School.csproj", "{0BCDED9F-4ECE-46D9-9293-D1ED6E301432}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DA6C2DB-5D19-48A9-B309-3E5D54DF351F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DA6C2DB-5D19-48A9-B309-3E5D54DF351F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DA6C2DB-5D19-48A9-B309-3E5D54DF351F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DA6C2DB-5D19-48A9-B309-3E5D54DF351F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{324C925E-2405-42A5-A20B-5149C3E8A7B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{324C925E-2405-42A5-A20B-5149C3E8A7B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{324C925E-2405-42A5-A20B-5149C3E8A7B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{324C925E-2405-42A5-A20B-5149C3E8A7B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{294F99E9-3B35-43D2-BD34-FF783D50A694}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{294F99E9-3B35-43D2-BD34-FF783D50A694}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{294F99E9-3B35-43D2-BD34-FF783D50A694}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{294F99E9-3B35-43D2-BD34-FF783D50A694}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E95003E3-6AD2-4F9F-9E34-1FB6A7B686CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E95003E3-6AD2-4F9F-9E34-1FB6A7B686CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E95003E3-6AD2-4F9F-9E34-1FB6A7B686CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E95003E3-6AD2-4F9F-9E34-1FB6A7B686CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC6F49FE-6CE2-4D06-8558-593AC615CD72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC6F49FE-6CE2-4D06-8558-593AC615CD72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC6F49FE-6CE2-4D06-8558-593AC615CD72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC6F49FE-6CE2-4D06-8558-593AC615CD72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF094CBB-0879-4DC9-B125-DF2F67476211}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF094CBB-0879-4DC9-B125-DF2F67476211}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF094CBB-0879-4DC9-B125-DF2F67476211}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF094CBB-0879-4DC9-B125-DF2F67476211}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0BCDED9F-4ECE-46D9-9293-D1ED6E301432}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BCDED9F-4ECE-46D9-9293-D1ED6E301432}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BCDED9F-4ECE-46D9-9293-D1ED6E301432}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BCDED9F-4ECE-46D9-9293-D1ED6E301432}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97D4A577-56AB-408E-9A3D-DD099C77B2F3}
+	EndGlobalSection
+EndGlobal
